@@ -1,5 +1,7 @@
 # FinFlow — Transactional Payment Platform
 
+![CI](https://github.com/catlin518/finflow/actions/workflows/ci.yml/badge.svg)
+
 FinFlow is a Java-based backend payment platform designed to explore reliable financial transactions, concurrency control, idempotent payment processing, and database consistency.
 
 The project focuses on building a reliable payment engine using Spring Boot and PostgreSQL, supported by automated testing, containerisation, and continuous integration.
