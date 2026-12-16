@@ -7,6 +7,9 @@ import org.springframework.web.bind.annotation.RestController;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.ResponseStatus;
+import org.springframework.http.HttpStatus;
+
 
 
 
@@ -23,6 +26,7 @@ public class WalletController {
 
     // Create a new wallet for a user
     @PostMapping 
+    @ResponseStatus(HttpStatus.CREATED)  
     public Wallet createWallet(@RequestBody Wallet wallet) {
         return walletService.createWallet(wallet);
     }
